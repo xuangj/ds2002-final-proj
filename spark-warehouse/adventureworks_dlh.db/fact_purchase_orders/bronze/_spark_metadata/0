@@ -1,0 +1,2 @@
+v1
+{"path":"file:///Users/xuangjin/ds2002/Projects/final-project/spark-warehouse/adventureworks_dlh.db/fact_purchase_orders/bronze/part-00000-bc879d5b-0212-4e1f-bcda-87bd70b5a8dc-c000.snappy.parquet","size":6633,"isDir":false,"modificationTime":1766179065825,"blockReplication":1,"blockSize":33554432,"action":"add"}
